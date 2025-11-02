@@ -1,0 +1,13 @@
+[project]
+name = "babys-first-nn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.3.4",
+    "tinygrad",
+]
+
+[tool.uv.sources]
+tinygrad = { git = "https://github.com/tinygrad/tinygrad.git" }
